@@ -13,6 +13,10 @@
 Qiong Xia, Qinghua Zhang. "Comparative analysis of the efficacy of single-port versus traditional multi-port laparoscopic surgery for ovarian cysts : a retrospective cohort study." *PeerJ* 2026; 14: e20915.
 [doi:10.7717/peerj.20915](https://doi.org/10.7717/peerj.20915) · [Europe PMC](https://europepmc.org/article/PMC/PMC13007633).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 The values are Supplemental Information 1, `peerj-14-20915-s001.xlsx`, sheet `Sheet1` (rows 2-131 "Single-port", rows 132-261 "Multi-port"), captioned "Raw clinical data comparing single-hole and multi-hole groups". The Data Availability statement says: "The raw measurements are available in the Supplementary Files." The Methods describe a clinical cohort: "This retrospective cohort study included 260 patients with ovarian cysts who were treated at our hospital between January 2022 and September 2025." The sheet is transcribed in `PeerJ-2026-PMC13007633-10.7717--peerj.20915-single-port-laparoscopy-ovarian-cysts.csv` (`transcribe.py`).
@@ -213,7 +217,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding Statement). "The study was funded by the Natural Science Foundation of Xinjiang Uygur Autonomous Region (2023D01C122) and the ‘Tianshan Talents’ Medical and Health High-Level Personnel Training Plan (TSYC202301B128). The funders had no role in study design, data collection and analysis, decision to publish, or preparation of the manuscript."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
